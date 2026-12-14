@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin.html
+Disallow: /tools/
+Disallow: /out/
+Clean-param: preview&export /
+
+Sitemap: https://komfort-18.com/sitemap.xml
